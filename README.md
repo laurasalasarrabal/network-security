@@ -3,56 +3,116 @@
 
 # 🛡️ NETWORK SECURITY
 
-### Secure Infrastructure · Networking · Linux Hardening
+### Networking · Cybersecurity · Secure Infrastructure
 
 ![Security](https://img.shields.io/badge/NETWORK-SECURITY-8B5CF6?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-111827?style=for-the-badge&logo=gnubash&logoColor=white)
 
-<br>
+**Administración de redes, protección de sistemas y despliegue de infraestructuras seguras.**
 
-**Laboratorios de seguridad, administración de redes y protección de infraestructuras informáticas.**
-
-[Portfolio](https://laurasalasarrabal.github.io/) · [GitHub](https://github.com/laurasalasarrabal) · [Knowledge Base](https://github.com/laurasalasarrabal/asir-knowledge-base)
+[🌐 Technical Portfolio](https://laurasalasarrabal.github.io/) · [📚 Knowledge Base](https://github.com/laurasalasarrabal/asir-knowledge-base)
 
 </div>
 
 ---
 
-## 01 · Overview
+## 01 · About this repository
 
-Este repositorio reúne proyectos técnicos y laboratorios desarrollados durante mi formación en Administración de Sistemas Informáticos en Red (ASIR).
+Este repositorio reúne los conocimientos y proyectos desarrollados durante mi formación en Administración de Sistemas Informáticos en Red (ASIR), centrados en la seguridad informática, la administración de redes y la protección de infraestructuras.
 
-Su objetivo es documentar la implementación de infraestructuras seguras, mecanismos de autenticación, administración de redes y protección de servicios en entornos controlados.
-
-## 02 · Technical areas
-
-| Área | Competencias |
-| :--- | :--- |
-| 🔐 Authentication | Claves públicas y privadas, autenticación SSH |
-| 🌐 Networking | TCP/IP, interfaces y conectividad |
-| 🛡️ Network Security | Cortafuegos y seguridad perimetral |
-| 🖥️ Linux Hardening | Bastionado y protección de sistemas |
-| ⚙️ Automation | Automatización mediante scripts Bash |
-| 📊 Observability | Supervisión y comprobación de servicios |
+Los laboratorios se desarrollan en entornos controlados, utilizando máquinas virtuales y plataformas cloud.
 
 ---
 
-## 03 · Project catalog
+## 02 · Technical projects
 
-| ID | Proyecto | Tecnologías |
-| :--- | :--- | :--- |
-| P01 | Autenticación mediante claves | SSH · Linux |
-| P02 | Configuración de red | TCP/IP · Linux |
-| P04 | Exprimiendo SSH | OpenSSH · Bash · VMware |
-| P08 | Bastionado y observabilidad | Linux · Security |
-| P13 | Seguridad perimetral en OCI | iptables · OCI · Docker |
+### 🔐 P01 — Autenticación mediante claves
 
-> La documentación y los archivos de cada laboratorio se incorporarán progresivamente.
+Estudio de la autenticación mediante pares de claves públicas y privadas como alternativa a la autenticación tradicional mediante contraseña.
+
+**Competencias adquiridas:**
+
+- Fundamentos de criptografía asimétrica.
+- Autenticación segura.
+- Gestión y protección de claves.
+- Administración de accesos remotos.
+
+**Tecnologías:** Linux · SSH · OpenSSH
 
 ---
 
-## 04 · Technology stack
+### 🌐 P02 — Configuración de red
+
+Administración de la configuración de red en sistemas Linux, trabajando con interfaces, direccionamiento IP y comprobaciones de conectividad.
+
+**Competencias adquiridas:**
+
+- Configuración de interfaces de red.
+- Direccionamiento IPv4.
+- Administración de parámetros de red.
+- Diagnóstico de problemas de conectividad.
+
+**Tecnologías:** Linux · TCP/IP · VMware
+
+---
+
+### 🖥️ P04 — Exprimiendo SSH
+
+Administración avanzada del protocolo SSH para establecer conexiones remotas seguras entre diferentes sistemas Linux.
+
+El laboratorio incluye autenticación mediante claves, gestión de permisos, túneles SSH, mecanismos de protección del servicio y automatización de configuraciones.
+
+**Competencias adquiridas:**
+
+- Administración avanzada de OpenSSH.
+- Control de acceso mediante usuarios y grupos.
+- Túneles locales, remotos y dinámicos.
+- Protección del servicio SSH.
+- Automatización mediante scripts Bash.
+
+**Tecnologías:** OpenSSH · Debian · Linux · Bash · Knockd · VMware
+
+---
+
+### 🔒 P08 — Bastionado, puesta en producción segura y observabilidad
+
+Laboratorio orientado a la protección de sistemas y servicios antes de su puesta en producción.
+
+Se estudian mecanismos de bastionado, reducción de la superficie de exposición y supervisión del funcionamiento de la infraestructura.
+
+**Competencias adquiridas:**
+
+- Bastionado de sistemas.
+- Protección de servicios.
+- Aplicación de buenas prácticas de seguridad.
+- Monitorización y observabilidad.
+- Verificación de configuraciones.
+
+**Tecnologías:** Linux · Hardening · Monitoring · Security
+
+---
+
+### 🛡️ P13 — Seguridad perimetral en OCI y router Linux
+
+Diseño de una infraestructura protegida mediante políticas de filtrado de tráfico y administración de un router Linux.
+
+Se trabaja con instancias cloud, servicios contenerizados, reglas de cortafuegos y comunicación entre diferentes redes.
+
+**Competencias adquiridas:**
+
+- Administración de cortafuegos mediante iptables.
+- Políticas restrictivas de tráfico.
+- Seguridad perimetral en Oracle Cloud.
+- Configuración de redes WAN y LAN.
+- Comprobación de conectividad.
+- Documentación de arquitecturas mediante Mermaid.
+
+**Tecnologías:** Oracle Cloud · Linux · iptables · Docker · Mermaid
+
+---
+
+## 03 · Technology stack
 
 <div align="center">
 
@@ -75,75 +135,51 @@ Su objetivo es documentar la implementación de infraestructuras seguras, mecani
 
 ---
 
-## 05 · Repository structure
-
-Estructura prevista del repositorio:
-
-```text
-network-security/
-│
-├── README.md
-│
-├── P01-SSH-Key-Authentication/
-├── P02-Network-Configuration/
-├── P04-Advanced-SSH/
-├── P08-Linux-Hardening/
-├── P13-Perimeter-Security/
-│
-└── assets/
-```
-
-Cada proyecto podrá incluir:
-
-- Documentación técnica.
-- Diagramas de arquitectura.
-- Scripts de automatización.
-- Archivos de configuración revisados.
-- Capturas y comprobaciones.
-- Resolución de incidencias.
-
----
-
-## 06 · Documentation workflow
+## 04 · Security methodology
 
 ```mermaid
 flowchart LR
-    A[Planificación] --> B[Laboratorio]
-    B --> C[Configuración]
+    A[Planificación] --> B[Configuración]
+    B --> C[Protección]
     C --> D[Verificación]
-    D --> E[Documentación]
-    E --> F[GitHub]
-    F --> G[Portfolio]
+    D --> E[Monitorización]
+    E --> F[Documentación]
 
     style A fill:#312e81,color:#fff
     style B fill:#4338ca,color:#fff
     style C fill:#6d28d9,color:#fff
     style D fill:#7c3aed,color:#fff
     style E fill:#2563eb,color:#fff
-    style F fill:#1e293b,color:#fff
-    style G fill:#047857,color:#fff
+    style F fill:#047857,color:#fff
 ```
 
 ---
 
-## 07 · Security principles
+## 05 · Technical competencies
 
-- Principio de mínimo privilegio.
-- Autenticación segura.
-- Reducción de la superficie de exposición.
-- Protección de credenciales.
-- Verificación de configuraciones.
-- Documentación reproducible.
-
-Todos los laboratorios están orientados al aprendizaje y a la administración defensiva de sistemas en entornos autorizados.
+| Competencia | Área de aplicación |
+| :--- | :--- |
+| Autenticación segura | SSH y criptografía |
+| Administración de redes | TCP/IP y conectividad |
+| Seguridad perimetral | Cortafuegos y filtrado |
+| Bastionado | Protección de sistemas |
+| Cloud Security | Oracle Cloud Infrastructure |
+| Automatización | Bash Scripting |
+| Observabilidad | Supervisión de servicios |
+| Documentación | Git, Markdown y Mermaid |
 
 ---
 
-## 08 · Related resources
+## 06 · Security principles
 
-- [Technical Portfolio](https://laurasalasarrabal.github.io/)
-- [ASIR Knowledge Base](https://github.com/laurasalasarrabal/asir-knowledge-base)
-- [Technical Documentation — GitBook](https://asir-knowledge-base.gitbook.io/asir-knowledge-base-docs/)
+- Principio de mínimo privilegio.
+- Defensa en profundidad.
+- Protección de credenciales.
+- Reducción de la superficie de exposición.
+- Verificación de configuraciones.
+- Documentación técnica reproducible.
+
+Todos los proyectos tienen una finalidad educativa y defensiva.
 
 ---
 
@@ -153,6 +189,9 @@ Todos los laboratorios están orientados al aprendizaje y a la administración d
 
 **Building knowledge. Securing infrastructure.**
 
-![Status](https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-10B981?style=flat-square)
+![Projects](https://img.shields.io/badge/PROJECTS-05-8B5CF6?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-ACTIVE-10B981?style=for-the-badge)
+
+[Visit my technical portfolio](https://laurasalasarrabal.github.io/)
 
 </div>
